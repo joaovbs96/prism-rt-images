@@ -58,7 +58,7 @@ Images that show a material on the shader ball credit the geometry and the mater
 |---|---|---|
 | Geometry: the [Standard Shader Ball](https://github.com/usd-wg/assets/tree/main/full_assets/StandardShaderBall) | USD Working Group assets: geometry and textures by Chris Rydalch; specification and validation by André Mazzone; original scene by Thomas Anagnostou | CC BY 4.0 |
 | Material: `assets/materials/standard_surface_marble_solid.mtlx` | MaterialX project | Apache License 2.0 |
-| Material: `assets/materials/open_pbr_car_paint.mtlx` | PrismRT | Apache License 2.0 |
+| Material: `assets/materials/open_pbr_car_paint.mtlx` | PrismRT | CC BY 4.0 |
 | Material: the OpenPBR and Standard Surface examples of the MaterialX distribution (`open_pbr_default`, `open_pbr_glass`, `standard_surface_wood_tiled`, and those of `guides/material_features*.jpg`) | MaterialX project; not included | Apache License 2.0 |
 | Material: the tutorial glaze, the thin-walled glass and the unknown-node documents | PrismRT, written for the documentation | Apache License 2.0 |
 | Material: `fabric_a` and `column_a` of "Crytek Sponza" (`guides/obj_mtl_*.jpg`) | (c) 2010 Frank Meinl, Crytek, via Morgan McGuire's Computer Graphics Archive; not included | CC BY 3.0 |
